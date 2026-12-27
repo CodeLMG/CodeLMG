@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Wesley, Engenheiro de Software e CEO da .CODE</title>
+  <desc id="d">Aplicativos, sistemas web e automações sob medida</desc>
+  <rect width="1200" height="300" rx="14" fill="#050505"/>
+  <g fill="none" stroke-linecap="square">
+    <path d="M1085 82a96 96 0 1 0 0 136" stroke="#1c1c1c" stroke-width="44"/>
+  </g>
+  <circle cx="862" cy="226" r="24" fill="#ff1028"/>
+  <g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">
+    <text x="64" y="130" font-size="68" font-weight="700" fill="#f4f4f4">Wesley</text>
+    <text x="64" y="180" font-size="29" fill="#f4f4f4">Engenheiro de Software<tspan fill="#ff1028" dx="14">/</tspan><tspan dx="14">CEO · .CODE</tspan></text>
+    <text x="64" y="228" font-size="21" fill="#a2a2a2">Aplicativos, sistemas web e automações sob medida</text>
+  </g>
+</svg>
