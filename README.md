@@ -16,21 +16,21 @@ Curso bacharelado em Engenharia de Software na UniCesumar.
 
 # 💻 Tecnologias
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-![Node.js](https://img.shields.io/badge/Node.js-215732?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-4B6B16?style=for-the-badge&logo=vitest&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Flutter](./assets/flutter.svg)
+![Dart](./assets/dart.svg)
+![TypeScript](./assets/typescript.svg)
+![React](./assets/react.svg)
+![Next.js](./assets/next-js.svg)
+![Tailwind CSS](./assets/tailwind-css.svg)
+![Node.js](./assets/node-js.svg)
+![Python](./assets/python.svg)
+![PostgreSQL](./assets/postgresql.svg)
+![Supabase](./assets/supabase.svg)
+![GitHub Actions](./assets/github-actions.svg)
+![Vitest](./assets/vitest.svg)
+![Vercel](./assets/vercel.svg)
 
 # 🌐 Contato
 
-[![Site da .CODE](https://img.shields.io/badge/Site_da_.CODE-111827?style=flat&logo=googlechrome&logoColor=white)](https://code-com-iota.vercel.app/)
-[![E-mail](https://img.shields.io/badge/E--mail-C5221F?style=flat&logo=gmail&logoColor=white)](mailto:contato.codelb@gmail.com)
+[![Site da .CODE](./assets/site-da-code.svg)](https://code-com-iota.vercel.app/)
+[![E-mail](./assets/e-mail.svg)](mailto:contato.codelb@gmail.com)
